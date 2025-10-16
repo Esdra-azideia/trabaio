@@ -1,0 +1,44 @@
+body{
+    max-width: 800px;
+    margin: 0 auto;
+    border: 3px #000 solid;
+    border-radius: 15px;
+}
+
+.menu-principal{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: gold;
+}
+
+.Logo{
+    max-width: 100px;
+}
+
+.lista{
+    display: flex;
+    list-style: none;
+}
+
+.lista li{
+    margin-left: 20px;
+}
+
+.item-compra{
+    display: flex;
+    margin: 20px;
+    padding: 20px 30px;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.produto-imagem{
+    max-width: 300px;
+}
+
+
+.borda{
+    border: 3px #000 solid;
+}
